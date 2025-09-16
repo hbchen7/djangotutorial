@@ -1,0 +1,30 @@
+[project]
+name = "djangotutorial"
+version = "0.1.0"
+description = "Django tutorial project with polls app"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-django",
+    "black",
+    "flake8",
+    "django-debug-toolbar",
+    
+]
+
+[tool.django]
+settings_module = "mysite.settings"
+
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+    "flake8>=7.3.0",
+    "pytest>=8.4.2",
+    "pytest-django>=4.11.1",
+]
